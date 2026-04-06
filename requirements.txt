@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-community[pdf]
+
+pypdf
+
+sentence-transformers
+
+chromadb
+
+scikit-learn
+numpy
+
+python-dotenv
+requests

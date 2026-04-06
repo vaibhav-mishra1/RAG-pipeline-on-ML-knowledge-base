@@ -1,0 +1,21 @@
+Classical Machine Learning Algorithms
+
+Before deep learning became dominant, classical ML algorithms were (and still are) widely used. They are often preferred for tabular/structured data due to their speed, interpretability, and lower data requirements.
+
+Linear Regression: Predicts a continuous output by fitting a line (or hyperplane) to data. The model learns weights for each input feature. Ordinary Least Squares minimizes the sum of squared errors.
+
+Logistic Regression: Despite the name, it is a classification algorithm. It predicts the probability of a class using the sigmoid function and is used for binary classification (e.g., disease yes/no).
+
+Decision Trees: A tree-like structure where each internal node is a feature split, and leaves are predictions. Easy to interpret but prone to overfitting. Depth is a key hyperparameter.
+
+Random Forest: An ensemble of many decision trees trained on random subsets of data and features. Predictions are aggregated by majority vote (classification) or averaging (regression). It reduces overfitting through diversity.
+
+Gradient Boosting (XGBoost, LightGBM): Trees are trained sequentially — each tree corrects the errors of the previous one. Highly competitive on tabular data. Regularization parameters (learning rate, depth) are critical.
+
+Support Vector Machines (SVM): Finds the hyperplane that maximizes the margin between classes. The kernel trick allows SVMs to handle non-linear boundaries. Effective in high-dimensional spaces but slow on large datasets.
+
+K-Nearest Neighbors (KNN): Classifies a point based on the majority class of its K nearest neighbors. Simple and intuitive but computationally expensive at prediction time.
+
+Naive Bayes: A probabilistic classifier based on Bayes' theorem, assuming feature independence. Very fast and works well for text classification despite the strong independence assumption.
+
+Choosing the right algorithm depends on: size of data, interpretability requirements, nature of features (numeric vs. categorical), and speed constraints.

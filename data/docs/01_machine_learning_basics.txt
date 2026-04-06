@@ -1,0 +1,17 @@
+Machine Learning Basics
+
+Machine learning (ML) is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed for every task. Instead of writing rules manually, we feed data to algorithms that discover patterns on their own.
+
+There are three main types of machine learning:
+
+1. Supervised Learning: The model is trained on labeled data — meaning each input has a known correct output. Examples include spam detection (email labeled spam/not spam) and house price prediction (house features with known prices). Common algorithms are Linear Regression, Decision Trees, and Support Vector Machines.
+
+2. Unsupervised Learning: The model works with unlabeled data and tries to find hidden structure. Examples include customer segmentation and topic modeling. Common algorithms are K-Means Clustering and Principal Component Analysis (PCA).
+
+3. Reinforcement Learning: An agent learns by interacting with an environment and receiving rewards or penalties. It is used in game playing (like AlphaGo) and robotics.
+
+The basic machine learning workflow involves: collecting data, preprocessing it, selecting a model, training on data, evaluating performance, and deploying the model.
+
+Overfitting is a major problem in ML — it happens when the model learns the training data too well and performs poorly on new data. Regularization techniques like L1 (Lasso) and L2 (Ridge) help prevent overfitting.
+
+Underfitting occurs when the model is too simple to capture patterns in the data. The bias-variance tradeoff describes the tension between underfitting (high bias) and overfitting (high variance).

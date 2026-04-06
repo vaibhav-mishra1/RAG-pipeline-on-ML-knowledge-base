@@ -1,0 +1,31 @@
+Feature Engineering in Machine Learning
+
+Feature engineering is the process of using domain knowledge to create, transform, or select input variables (features) that help machine learning models learn better. It is often said that "better data beats better algorithms."
+
+Common Feature Engineering Techniques:
+
+1. Handling Missing Values:
+   - Deletion: Remove rows or columns with too many missing values.
+   - Imputation: Fill missing values with mean, median, or mode for numerical data, or the most frequent value for categorical data.
+   - Advanced: Use a model to predict missing values.
+
+2. Encoding Categorical Variables:
+   - Label Encoding: Assigning numbers to categories (e.g., Cat=0, Dog=1). Suitable for ordinal data.
+   - One-Hot Encoding: Creating a binary column for each category. Suitable for nominal data with no natural order.
+   - Target Encoding: Replacing categories with the mean of the target variable — useful but risks data leakage.
+
+3. Feature Scaling:
+   - Standardization (Z-score): Transforms features to have mean=0 and standard deviation=1. Good for algorithms that use distance (e.g., SVM, KNN).
+   - Min-Max Normalization: Scales features to a range [0, 1]. Good for neural networks.
+   - Why it matters: Distance-based algorithms are sensitive to feature scales.
+
+4. Creating New Features:
+   - Interaction terms: Multiply two features together to capture relationships.
+   - Polynomial features: Add squared or cubed terms.
+   - Date features: Extract day of week, month, or season from timestamps.
+
+5. Dimensionality Reduction:
+   - PCA (Principal Component Analysis): Projects high-dimensional data onto fewer dimensions while preserving variance.
+   - Feature Selection: Using statistical tests or model-based methods to remove irrelevant features.
+
+Feature importance from tree-based models (like Random Forest) is a useful tool to understand which features contribute most to predictions.

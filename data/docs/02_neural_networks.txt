@@ -1,0 +1,21 @@
+Neural Networks and Deep Learning
+
+A neural network is a computational model loosely inspired by the human brain. It consists of layers of nodes (neurons) connected by weighted edges. Data flows from the input layer through hidden layers to the output layer — this is called a feedforward network.
+
+Key components of a neural network:
+- Neurons: Basic computing units that take inputs, apply weights, sum them, and pass through an activation function.
+- Weights and Biases: Parameters that the network learns during training.
+- Activation Functions: Non-linear functions that allow networks to learn complex patterns. Common ones are ReLU (Rectified Linear Unit), Sigmoid, and Tanh.
+
+Training a neural network uses Backpropagation — an algorithm that computes gradients of the loss function with respect to every weight and updates them using Gradient Descent.
+
+The learning rate is a hyperparameter that controls how large each update step is. Too high and training is unstable; too low and it is very slow.
+
+Deep Learning refers to neural networks with many hidden layers. Deep networks can learn hierarchical features — for example, in image recognition, lower layers detect edges, middle layers detect shapes, and higher layers detect full objects.
+
+Common deep learning architectures:
+- Convolutional Neural Networks (CNNs): Specialized for image data, using convolution operations to detect spatial features.
+- Recurrent Neural Networks (RNNs): Designed for sequential data like text and time series, with loops that allow information to persist.
+- Transformers: The dominant architecture for NLP tasks, using attention mechanisms instead of recurrence.
+
+Batch Normalization, Dropout, and residual connections are common techniques used to train deep networks more effectively and prevent overfitting.

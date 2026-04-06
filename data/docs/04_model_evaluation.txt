@@ -1,0 +1,22 @@
+Model Evaluation in Machine Learning
+
+Evaluating a machine learning model correctly is just as important as training it. Without proper evaluation, you cannot know if your model will generalize to new data.
+
+Train-Test Split: The dataset is divided into a training set (used to train the model) and a test set (held out to evaluate the model). A common split is 80% train and 20% test. Cross-validation (especially k-fold) is a more robust technique where the data is split into k subsets and the model is trained and evaluated k times.
+
+Classification Metrics:
+- Accuracy: Percentage of correct predictions. Can be misleading on imbalanced datasets.
+- Precision: Of all positive predictions, how many are actually positive? (TP / TP + FP)
+- Recall (Sensitivity): Of all actual positives, how many did the model find? (TP / TP + FN)
+- F1-Score: The harmonic mean of precision and recall. Useful when classes are imbalanced.
+- AUC-ROC: The area under the Receiver Operating Characteristic curve. Measures how well the model distinguishes between classes.
+
+Regression Metrics:
+- Mean Absolute Error (MAE): Average of absolute differences between predictions and actual values.
+- Mean Squared Error (MSE): Average of squared differences. Penalizes larger errors more.
+- Root Mean Squared Error (RMSE): Square root of MSE — in the same units as the target variable.
+- R-squared (R²): Proportion of variance explained by the model. Ranges from 0 to 1.
+
+Confusion Matrix: A table showing TP (True Positive), TN (True Negative), FP (False Positive), FN (False Negative) counts. It gives a full picture of where the model makes mistakes.
+
+Validation Set: A third split used to tune hyperparameters during training, separate from the final test set. This prevents information leakage from the test set.

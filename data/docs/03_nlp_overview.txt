@@ -1,0 +1,20 @@
+Natural Language Processing (NLP)
+
+Natural Language Processing (NLP) is the field of AI focused on enabling computers to understand, interpret, and generate human language. It sits at the intersection of linguistics, computer science, and machine learning.
+
+Core NLP tasks include:
+- Text Classification: Assigning labels to text (e.g., sentiment analysis: positive/negative).
+- Named Entity Recognition (NER): Identifying names of people, organizations, and locations in text.
+- Machine Translation: Translating text from one language to another (e.g., Google Translate).
+- Question Answering: Answering questions based on a passage of text.
+- Text Summarization: Generating a shorter version of a document while keeping key information.
+
+Traditional NLP relied on hand-crafted features and statistical models like Naive Bayes and TF-IDF (Term Frequency-Inverse Document Frequency). TF-IDF measures how important a word is in a document relative to a collection of documents.
+
+Word Embeddings revolutionized NLP by representing words as dense numeric vectors. Word2Vec (2013) was a key breakthrough — it learned embeddings so that similar words are close together in vector space. For example, the vector for "king" minus "man" plus "woman" is close to "queen."
+
+The Transformer architecture (introduced in the paper "Attention is All You Need" in 2017) transformed NLP. It uses self-attention mechanisms to process all words in parallel and capture long-range dependencies.
+
+Large Language Models (LLMs) like GPT and BERT are pre-trained Transformers on massive text corpora. They can be fine-tuned for specific tasks with relatively little labeled data — this is called transfer learning.
+
+Retrieval-Augmented Generation (RAG) is a modern technique that combines information retrieval with generation, allowing LLMs to answer questions based on specific external documents rather than only their training knowledge.

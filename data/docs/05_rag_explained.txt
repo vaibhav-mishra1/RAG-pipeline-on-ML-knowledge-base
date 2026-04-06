@@ -1,0 +1,23 @@
+Retrieval-Augmented Generation (RAG)
+
+Retrieval-Augmented Generation (RAG) is a technique that enhances Large Language Models (LLMs) by giving them access to external knowledge at inference time. Instead of relying solely on the LLM's internal training knowledge, RAG retrieves relevant documents and includes them in the prompt as context.
+
+Why RAG is Useful:
+- LLMs have a knowledge cutoff date and cannot answer questions about recent events.
+- LLMs sometimes hallucinate (make up confident-sounding but incorrect answers).
+- Organizations often need to query their own private documents that the LLM was never trained on.
+- RAG allows the system to cite sources, making answers more verifiable.
+
+The RAG Pipeline has these key stages:
+1. Document Loading: Reading source documents (PDFs, text files, websites, etc.).
+2. Chunking: Splitting long documents into smaller, manageable pieces. This is important because embedding models and LLM context windows have size limits.
+3. Embedding: Converting each chunk into a dense numeric vector using an embedding model. Semantically similar chunks have vectors that are close together in vector space.
+4. Vector Store: Storing all chunk embeddings in a vector database (like ChromaDB or FAISS) that supports fast similarity search.
+5. Retrieval: Given a user query, embed it and search the vector store for the most similar chunks (using cosine similarity or dot product).
+6. Generation: Pass the retrieved chunks as context to an LLM, which generates a final answer.
+
+Chunking Strategies: Fixed-size chunking splits text by character count. Semantic chunking splits by paragraphs or sentences. Chunk overlap helps preserve context across boundaries.
+
+Embedding Models: Models like `all-MiniLM-L6-v2` from Sentence Transformers are fast and widely used for RAG. OpenAI's `text-embedding-ada-002` is a popular API-based option.
+
+Evaluation of RAG systems typically measures: retrieval quality (are the right chunks found?), answer faithfulness (does the answer follow from the retrieved context?), and answer relevance (does the answer address the question?).

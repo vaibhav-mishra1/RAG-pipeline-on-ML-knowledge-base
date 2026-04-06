@@ -15,6 +15,12 @@ Instead of asking a general-purpose AI (which might hallucinate), this system:
 
 ---
 
+## A Short Demonstration Video
+
+A short video (3 minutes) demonstrating application's functionality, showcasing the scraping process, LLM interaction, and the final output.
+
+`https://drive.google.com/file/d/1L4K7xzL65PvatT2pUKLom9PoiNsNnFRl/view?usp=sharing`
+
 ## Pipeline Flow
 
 ```
